@@ -1,0 +1,10 @@
+OpenSV
+Copyright 2026 OpenSV Contributors
+
+This product includes software developed for the OpenSV project.
+
+WireMock
+OpenSV uses WireMock OSS as its first virtualisation engine.
+WireMock is licensed under the Apache License, Version 2.0.
+https://github.com/wiremock/wiremock
+https://wiremock.org

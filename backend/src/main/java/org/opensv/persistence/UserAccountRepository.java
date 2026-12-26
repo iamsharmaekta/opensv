@@ -1,0 +1,12 @@
+package org.opensv.persistence;
+
+import java.util.Optional;
+import java.util.UUID;
+
+import org.opensv.domain.UserAccount;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface UserAccountRepository extends JpaRepository<UserAccount, UUID> {
+
+	Optional<UserAccount> findByEmail(String email);
+}

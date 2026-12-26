@@ -1,0 +1,13 @@
+opensv:
+  cors:
+    allowed-origins: http://localhost:5173
+  wiremock:
+    base-url: http://localhost:8089
+    connect-timeout: 1s
+    read-timeout: 1s
+  mock:
+    public-base-url: http://localhost:8089
+  ai:
+    base-url:
+    api-key:
+    model: gpt-4o-mini

@@ -180,10 +180,19 @@ Backend integration tests use Testcontainers and need Docker.
 
 ## Documentation
 
-- [Architecture](ARCHITECTURE.md)
+The full documentation set is in [`docs/`](docs/README.md).
+
+- [Getting started](docs/getting-started.md)
+- [User guides](docs/README.md#tutorials-and-guides)
+- [Architecture](docs/concepts/architecture.md)
+- [REST API](docs/reference/rest-api.md)
+- [Configuration](docs/reference/configuration.md)
+- [Local development](docs/operations/local-development.md)
+- [Deployment](docs/operations/deployment.md)
 - [Contributing](CONTRIBUTING.md)
 - [Security](SECURITY.md)
 - [Code of conduct](CODE_OF_CONDUCT.md)
+- [AI planning records](docs/ai/README.md)
 - API docs: http://localhost:8080/swagger-ui.html when the backend is running
 
 ## License

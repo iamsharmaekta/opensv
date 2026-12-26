@@ -4,9 +4,10 @@ Thanks for helping build OpenSV.
 
 ## Before you start
 
-1. Read [ARCHITECTURE.md](ARCHITECTURE.md).
+1. Read the [documentation home](docs/README.md) and [architecture](docs/concepts/architecture.md).
 2. Copy `.env.example` to `.env`.
 3. Run `docker compose up -d --build` and confirm the UI loads.
+4. Follow [local development](docs/operations/local-development.md) if you are changing the backend or frontend on the host.
 
 ## Development workflow
 
@@ -14,7 +15,7 @@ Thanks for helping build OpenSV.
 2. Keep changes focused. Phase boundaries in the README still apply.
 3. Add or update tests for behaviour you change.
 4. Run backend and frontend tests before opening a pull request.
-5. Update docs when behaviour, configuration, or architecture changes.
+5. Update `docs/` when behaviour, configuration, or architecture changes.
 
 ## Pull requests
 

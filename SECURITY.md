@@ -19,6 +19,8 @@ Include:
 
 You should receive an acknowledgement within 7 days.
 
+The control-plane security model is described in [docs/concepts/security.md](docs/concepts/security.md).
+
 ## Handling secrets
 
 - Use environment variables. See `.env.example`.
